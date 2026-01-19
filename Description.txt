@@ -1,0 +1,243 @@
+Project Details
+$30.00 – 250.00 USD
+
+I’m looking for a strategist/copywriter to re-architect and rewrite my entire service menu for a high-end auto detailing business.
+
+This project is strategy + copy only.
+You will not edit anything inside my app or website — I will implement the final structure myself via an admin panel.
+
+Your job is to design a decision-driven service menu that is:
+• Clear and premium for customers
+• SEO-optimized for my website
+• ASO-optimized for my mobile app
+
+
+Context
+
+I currently have a full service menu live inside my app. I will provide:
+• Screenshots / exports of my current services
+• Existing pricing ranges
+• Current tier structure
+• Target services I want to emphasize
+
+Your role is to analyze what exists and rebuild it properly, not just rewrite text.
+
+
+Scope of Work
+
+You will:
+• Re-architect the service menu using Good / Better / Best hierarchy
+• Rename services and tiers where needed
+• Rewrite descriptions to focus on outcomes and value
+• Naturally integrate SEO + ASO keywords without sounding stuffed or robotic
+• Optimize wording so services perform well in:
+• Google search (SEO)
+• App service listings & in-app search (ASO)
+• Define add-on positioning (what’s core vs optional)
+• Reduce customer confusion and price resistance
+
+This is not basic SEO copywriting and not generic descriptions.
+
+
+SEO + ASO REQUIREMENTS (Important)
+
+Each service description must:
+• Include primary and secondary keywords relevant to:
+• Auto detailing
+• Interior detailing
+• Exterior detailing
+• Ceramic coating
+• Paint correction
+• Be written in natural language suitable for both:
+• Website pages
+• Mobile app service listings
+• Avoid keyword stuffing or unnatural phrasing
+• Be structured so keywords appear:
+• In service titles
+• In the first 1–2 sentences
+• Naturally throughout the description
+
+If you have experience writing for apps or marketplaces, that is a major plus.
+
+⸻
+
+What the Menu Must Do
+• Make the “right” option feel obvious
+• Reduce explanation during booking
+• Increase average ticket without aggressive upselling
+• Rank well in search and app discovery
+• Sound confident, premium, and intentional
+
+No filler language.
+No discount framing.
+No checklist-style copy.
+
+⸻
+
+Deliverables
+
+Final delivery should be a structured document containing:
+• Final service names (SEO & ASO friendly)
+• Tier hierarchy with rationale
+• Polished service descriptions with embedded keywords
+• Add-on positioning and wording
+• Notes explaining keyword strategy and placement
+
+This document will be used to update my app and website directly.
+
+⸻
+
+Who This Is For
+
+This project is for someone experienced in:
+• Service-based pricing psychology
+• SEO writing for local services
+• ASO-friendly copy for apps
+• Premium service positioning
+
+If your work is limited to blogs or ads only, this is not a fit.
+
+
+Budget
+
+$150–$300 USD
+Paying for strategy + keyword intelligence, not just writing.
+
+
+To Apply
+
+Please include:
+• Examples of SEO-optimized service pages or menus
+• Any experience with ASO or app-based service listings
+• Brief explanation of how you balance keywords with conversion
+• Confirmation you are comfortable delivering this as a document only
+
+
+Final Note
+
+This menu will define:
+• How customers choose services
+• How much they spend
+• How my business appears in search and app discovery
+
+I’m looking for clarity, hierarchy, authority — and search performance.
+
+
+
+-------------------------------------------------------------------------------------
+
+Here are the kickoff details:
+
+1) Current service menu
+I’m attaching screenshots of my existing services for reference.
+
+2) Pricing approach
+Please keep pricing as ranges (not exact prices), using “starting at” language where appropriate.
+
+General ranges to work within:
+• Interior services: $___ – $___
+• Exterior services: $___ – $___
+• Full detail / bundled services: $___ – $___
+• Ceramic coating / paint correction: $___ – $___
+
+3) Priority services to emphasize
+Primary focus (highest value / margin):
+• Ceramic coatings
+• Paint correction
+• Full interior & exterior details
+
+Secondary / supporting services:
+• Basic details and add-ons
+
+4) Target service area (for local SEO context)
+Primary location: Grant Park, IL
+
+Core nearby towns:
+• Kankakee
+• Bourbonnais
+• Manteno
+• Bradley
+• Peotone
+• Momence
+
+Extended service area (typically for higher-value services such as ceramic coatings and paint correction):
+• New Lenox
+• Mokena
+• Orland Park
+
+Please reference locations naturally where relevant, without keyword stuffing or repeating towns in every service description.
+
+5) Brand tone & positioning
+• Premium, professional, and confident
+• Clear value and quality — not salesy or hype-driven
+• Emphasis on protection, longevity, craftsmanship, and trust
+• Avoid gimmicky language or emojis
+
+6) Structure & constraints
+• Use a Good / Better / Best tier structure where applicable
+• Clearly separate core packages from add-ons
+• Condition-based language is acceptable (e.g., “based on vehicle condition”)
+• Copy must work across website, Google Business Profile, and mobile app
+
+Let me know if you need anything else before starting. Looking forward to the first draft.
+
+Michael
+
+--------------------------------------------------------------------------
+
+
+Thanks for sending this over. I like the direction — especially
+restructuring around customer intent and reducing decision friction for an
+app-first booking flow. The “Four Pillars” + selective Good/Better/Best
+approach makes sense.
+To move forward, I need this converted from strategy into final,
+ready-to-implement deliverables for my app + website + Google Business
+Profile:
+1.
+Final Service Architecture (Mapped to my real services):
+-
+Exact service names + tier logic (ex: OP3/OP5/OP7/OPX, Full Detail
+tiers, etc.)
+-
+Clear “who this is for” one-liners per option
+-
+What’s included (short version) + what’s included (expanded version)
+2.
+Pricing + size logic:
+-
+How pricing displays by vehicle size (Small/SUV/Large)
+-
+Where/when “condition-based adjustments” appear (heavy soil, pet hair,
+tar/sap, etc.)
+-
+Add-on structure that matches how customers actually buy
+3.
+Implementation formats:
+-
+Provide the final output in copy/paste format (Google Doc + a clean
+table/CSV) so my dev can drop it into the app easily.
+-
+Also provide GBP-ready service blurbs and ASO/SEO keyword suggestions
+per pillar (not keyword stuffing — just smart phrasing).
+4.
+Proof / benchmarking:
+-
+If you’re citing benchmarking, please share examples of the brands/menus
+you referenced and what criteria you used.
+If you can deliver the above, this becomes extremely actionable and worth
+implementing.
+Thanks,
+Michael
+Porter’s Detailing
+9:24 PM
+I sent you back an email
+
+------------------------------------------------------------------------
+
+
+Deliverable:
+
+CSV: https://docs.google.com/spreadsheets/d/15M9kYM9sGIOdmc2vKTx68blSzdP42j1C/edit?usp=sharing&ouid=107535863699779012634&rtpof=true&sd=true
+
+Google Doc: https://docs.google.com/document/d/1Gx5JhcIaEID92WakzoAS7hTgzOaw0-UnUFmQTwaO0GM/edit?usp=sharing
+
